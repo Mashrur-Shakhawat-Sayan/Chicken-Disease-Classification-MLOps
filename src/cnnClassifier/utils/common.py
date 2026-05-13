@@ -1,9 +1,9 @@
 import os
+import json
 from pathlib import Path
 import yaml
 from box import ConfigBox
 from ensure import ensure_annotations
-
 
 @ensure_annotations
 def read_yaml(path_to_yaml: Path) -> ConfigBox:
@@ -20,3 +20,8 @@ def create_directories(path_to_directories: list, verbose=True):
 
         if verbose:
             print(f"created directory at: {path}")
+
+@ensure_annotations
+def save_json(path: Path, data: dict):
+    with open(path, "w") as f:
+        json.dump(data, f, indent=4)
