@@ -9,7 +9,6 @@ static/uploads/
 .dvc/tmp/
 .dvc/lock
 
-*.h5
 *.keras
 
 src/cnnClassifier.egg-info/
